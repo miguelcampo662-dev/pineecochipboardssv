@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PineEco Chipboards - Waste to Wonder!</title>
+    <style>
+        /* Modern & Cartoon Style CSS */
+        :root {
+            /* Fun, natural color palette */
+            --pine-green: #2ECC71; /* Brighter Green */
+            --pineapple-yellow: #F1C40F; /* Bright Yellow */
+            --sky-blue: #3498DB; /* For accents */
+            --coral-red: #E74C3C; /* For attention */
+            --bg-light: #ECF0F1; /* Off-white background */
+            --text-dark: #2C3E50;
+            /* Using a friendly, rounded font (Comic Sans MS is used for a cartoon feel) */
+            --font-main: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Fun Button Styling */
+        .cta-button {
+            display: inline-block;
+            background-color: var(--pineapple-yellow);
+            color: var(--text-dark);
+            padding: 15px 35px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px; /* Fully rounded */
+            border: 4px solid var(--text-dark); /* Bold outline */
+            box-shadow: 5px 5px 0px var(--coral-red); /* Comic-book shadow */
+            transition: all 0.1s;
+            margin: 10px;
+            font-size: 1.1em;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            box-shadow: 2px 2px 0px var(--coral-red);
+            transform: translate(3px, 3px);
+        }
+
+        /* Hero Section - Big Impact */
+        .hero {
+            background-color: var(--pine-green);
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            border-bottom: 8px solid var(--text-dark);
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 15px;
+            line-height: 1.1;
+        }
+
+        .hero h2 {
+            font-size: 1.8em;
+            margin-bottom: 50px;
+            font-weight: 500;
+            color: var(--pineapple-yellow);
+        }
+
+        /* Features Section - Grid with Big Icons */
+        .features {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .features h3 {
+            font-size: 2.5em;
+            color: var(--coral-red);
+            margin-bottom: 60px;
+            border-bottom: 3px dashed var(--sky-blue);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-item {
+            padding: 25px;
+            background: white;
+            border-radius: 15px;
+            border: 3px solid var(--text-dark);
+            box-shadow: 8px 8px 0px var(--sky-blue);
+            transition: transform 0.2s;
+        }
+
+        .feature-item:hover {
+            transform: scale(1.05);
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .feature-item h4 {
+            color: var(--pine-green);
+            font-size: 1.4em;
+            margin-top: 15px;
+        }
+
+        /* Contact Section - Energetic */
+        .contact {
+            background-color: var(--sky-blue);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            border-top: 8px solid var(--text-dark);
+        }
+
+        .contact h3 {
+            font-size: 2.2em;
+            margin-bottom: 30px;
+        }
+        
+        .contact-button {
+            background-color: var(--coral-red);
+            color: white;
+            box-shadow: 5px 5px 0px var(--text-dark);
+            border: 4px solid var(--text-dark);
+        }
+        
+        .contact-button:hover {
+            background-color: #C0392B;
+        }
+        
+        .contact-info p {
+            margin: 5px 0;
+            font-size: 1.1em;
+        }
+        
+        .contact-info a {
+            color: var(--pineapple-yellow);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: var(--bg-light);
+            text-align: center;
+            padding: 20px 0;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container" style="text-align: center; padding: 20px;">
+            <span style="font-size: 2.2em; font-weight: bold; color: var(--text-dark);">🌱 PineEco Chipboards</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Trash to Treasure! 🌟</h1>
+            <h2>
+                The Philippines' **Sustainable, Low-Cost Chipboard**—<br>
+                Made 100% from Upcycled Pineapple Waste! 🍍
+            </h2>
+            <a href="#contact" class="cta-button">Grab Your FREE Sample Kit!</a>
+            <a href="#features" class="cta-button" style="background-color: #fff; color: var(--pine-green);">See the Specs!</a>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h3>Why PineEco is the Coolest Board Around!</h3>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <span class="feature-icon">♻️</span>
+                    <h4>Zero Waste Hero</h4>
+                    <p>We save tons of pineapple crowns from the landfill, stopping pollution and saving trees! (Based on mission/relevance)</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">💸</span>
+                    <h4>Super Affordable Price!</h4>
+                    <p>Get the quality you need without the high costs of traditional wood. Great for students and businesses! (Based on solution/impact)</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">💪</span>
+                    <h4>Durable and Strong</h4>
+                    <p>Lightweight, tough, and water-resistant. Perfect for furniture, packaging, and cool interior designs!</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🧑‍🌾</span>
+                    <h4>Local Community Power</h4>
+                    <p>Your order creates green jobs and supports farming families right here in the Philippines! (Based on social/economic relevance)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h3>Ready to Make the Switch? Let's Talk!</h3>
+            <p style="font-size: 1.2em;">We're looking for furniture makers and construction partners who want to build a greener future.</p>
+            
+            <a href="mailto:sales@pineecochipboards.com" class="cta-button contact-button">Email for a Price Quote!</a>
+            
+            <div class="contact-info" style="margin-top: 30px;">
+                <p><strong>Hotline:</strong> <a href="tel:+639175557463">+63 917 555 PINE</a></p>
+                <p><strong>Find Us:</strong> TUP Manila, Innovation Hub. (Based on venture location)</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            &copy; 2025 PineEco Chipboards. Build Green. Build Smart.
+        </div>
+    </footer>
+
+</body>
+</html>
